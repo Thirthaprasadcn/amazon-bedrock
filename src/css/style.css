@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap');
+
+/* Light Glassmorphism Theme */
+
+/* Hide default streamlit elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Main background */
+.stApp {
+    background: linear-gradient(135deg, #f0fdf4 0%, #e0f2fe 100%);
+    color: #1e293b;
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background: rgba(255, 255, 255, 0.7) !important;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-right: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+[data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2, [data-testid="stSidebar"] h3 {
+    color: #334155;
+}
+
+/* Inputs styling */
+.stTextInput > div > div > input, 
+.stTextArea > div > div > textarea, 
+.stSelectbox > div > div > div, 
+.stChatInput > div {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+    color: #1e293b !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+    border-radius: 12px !important;
+    transition: all 0.3s ease;
+}
+
+.stChatInput > div {
+    padding: 2px;
+}
+
+.stTextInput > div > div > input:focus, 
+.stTextArea > div > div > textarea:focus, 
+.stSelectbox > div > div > div:focus, 
+.stChatInput > div:focus-within {
+    border-color: #0ea5e9 !important;
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2) !important;
+}
+
+/* Button styling */
+.stButton > button {
+    background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 10px 24px !important;
+    font-weight: 600 !important;
+    transition: all 0.3s ease !important;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(14, 165, 233, 0.2) !important;
+}
+
+.stButton > button:active {
+    transform: translateY(0);
+}
+
+/* Native Chat styling */
+[data-testid="stChatMessage"] {
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    backdrop-filter: blur(10px);
+    animation: fadeIn 0.5s ease;
+    color: #334155;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+/* User Message specific styling */
+[data-testid="stChatMessage"][data-baseweb="user"] {
+    background: rgba(14, 165, 233, 0.1);
+    border: 1px solid rgba(14, 165, 233, 0.2);
+}
+
+/* Typography */
+h1 {
+    background: linear-gradient(to right, #0284c7, #4f46e5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+p, div, span {
+    font-family: 'Outfit', sans-serif;
+}
+
+/* Sliders */
+.stSlider [data-baseweb="slider"] {
+    padding-top: 10px;
+}
+
+.stSlider div[data-testid="stThumbValue"] {
+    color: #1e293b;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
